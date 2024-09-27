@@ -1,2 +1,26 @@
 # Workshop 3 - Automatización
-## Juan Manuel Parrado y Juanita Sarmiento
+Juan Manuel Parrado y Juanita Sarmiento
+El propósito de esta wiki es presentar un registro detallado del proceso llevado a cabo durante el taller, con el fin de automatizar de manera efectiva los niveles de los tanques que contienen líquidos químicos, siguiendo las pautas establecidas y reduciendo así el consumo de energía y el desperdicio de líquidos.
+1. [Pasos iniciales](https://github.com/juanitasarco/Workshop-3/wiki/Home/_edit#pasos-iniciales)
+2. [Diagrama Ladder](https://github.com/juanitasarco/Workshop-3/wiki/Home/_edit#diagrama-ladder)
+3. [HMI en CoDeSys](https://github.com/juanitasarco/Workshop-3/wiki/Home/_edit#hmi-en-codesys)
+4. [Solución en OpenPLC](https://github.com/juanitasarco/Workshop-3/wiki/Home/_edit#soluci%C3%B3n-en-openplc)
+## Pasos iniciales
+Para dar inicio al taller, se realizó un análisis de las entradas y salidas del sistema. Se identificaron tres entradas (B1, B2 y B3), correspondientes a sensores que indican, respectivamente, tanque vacío, nivel mínimo y exceso de líquido. Asimismo, se establecieron cinco salidas (H1, H2, H3, H4 y H5) que visualizan los estados de tanque vacío, nivel bajo, nivel alto, nivel correcto y error.
+
+Para cada una de las salidas del sistema, se construyeron tablas de verdad que describen su comportamiento lógico. En el caso de la salida de error H5, fue necesario utilizar un mapa de Karnaugh para obtener una expresión lógica simplificada, lo cual permitió optimizar el diseño del circuito.
+![Tablas de verdad](https://github.com/user-attachments/assets/b564b3dd-a3f3-4b02-ada2-01a7b89ae07b)
+
+
+Basándose en las tablas de verdad y las simplificaciones realizadas, se procedió a diseñar el diagrama esquemático del sistema digital.
+IMAGEN
+## Diagrama Ladder
+Con base en el diagrama esquemático previamente diseñado, se procedió a desarrollar el diagrama Ladder en el entorno de programación CoDeSys. Cada elemento del diagrama Ladder fue rotulado con las variables de entrada y salida definidas anteriormente.
+![Ladder](https://github.com/user-attachments/assets/0fc79b56-ed1e-4591-a178-1ddaad841170)
+
+## HMI en CoDeSys
+Con la varibales previamente creadas para el diagrama Ladder fue posible reaizar el HMI para evidenciar de manera visual la simulación del proceso.
+![HMI](https://github.com/user-attachments/assets/10d1020c-7944-485d-9901-8866fec0ca6e)
+
+## Solución en OpenPLC
+a
