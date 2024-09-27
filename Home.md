@@ -9,13 +9,16 @@ El propósito de esta wiki es presentar un registro detallado del proceso llevad
 Para dar inicio al taller, se realizó un análisis de las entradas y salidas del sistema. Se identificaron tres entradas (B1, B2 y B3), correspondientes a sensores que indican, respectivamente, tanque vacío, nivel mínimo y exceso de líquido. Asimismo, se establecieron cinco salidas (H1, H2, H3, H4 y H5) que visualizan los estados de tanque vacío, nivel bajo, nivel alto, nivel correcto y error.
 
 Para cada una de las salidas del sistema, se construyeron tablas de verdad que describen su comportamiento lógico. En el caso de la salida de error H5, fue necesario utilizar un mapa de Karnaugh para obtener una expresión lógica simplificada, lo cual permitió optimizar el diseño del circuito.
+
 ![Tablas de verdad](https://github.com/user-attachments/assets/b564b3dd-a3f3-4b02-ada2-01a7b89ae07b)
 
 
 Basándose en las tablas de verdad y las simplificaciones realizadas, se procedió a diseñar el diagrama esquemático del sistema digital.
-IMAGEN
+![Esquematico](https://github.com/user-attachments/assets/a92d7b28-4516-40e7-b81e-4bbe424e02a2)
+
 ## Diagrama Ladder
 Con base en el diagrama esquemático previamente diseñado, se procedió a desarrollar el diagrama Ladder en el entorno de programación CoDeSys. Cada elemento del diagrama Ladder fue rotulado con las variables de entrada y salida definidas anteriormente.
+
 ![Ladder](https://github.com/user-attachments/assets/0fc79b56-ed1e-4591-a178-1ddaad841170)
 
 ## HMI en CoDeSys
