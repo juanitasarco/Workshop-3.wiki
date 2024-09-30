@@ -19,24 +19,28 @@ Basándose en las tablas de verdad y las simplificaciones realizadas, se procedi
 ![Esquematico](https://github.com/user-attachments/assets/a92d7b28-4516-40e7-b81e-4bbe424e02a2)
 
 ## Diagrama Ladder
-Con base en el diagrama esquemático previamente diseñado, se procedió a desarrollar el diagrama Ladder en el entorno de programación CoDeSys. Cada elemento del diagrama Ladder fue rotulado con las variables de entrada y salida definidas anteriormente.
+Para facilitar la programación y la comprensión del sistema, se optó por desarrollar el diagrama Ladder en el entorno CoDeSys. Esta herramienta visual permite representar de forma intuitiva la lógica de control mediante elementos gráficos similares a los circuitos eléctricos. Cada elemento del diagrama Ladder fue cuidadosamente rotulado con las variables de entrada y salida, lo que facilita la depuración y la modificación del programa. Además, CoDeSys ofrece una amplia gama de funciones y bibliotecas predefinidas que agilizan el desarrollo del proyecto.
 
 ![Ladder](https://github.com/user-attachments/assets/0fc79b56-ed1e-4591-a178-1ddaad841170)
 
 ## HMI en CoDeSys
-Con la varibales previamente creadas para el diagrama Ladder fue posible reaizar el HMI para evidenciar de manera visual la simulación del proceso.
+Con las variables previamente creadas para el diagrama Ladder, se procedió a desarrollar la interfaz HMI. Esta interfaz permite una interacción más intuitiva con el sistema, visualizando de manera clara y concisa el estado de las variables del proceso.
 
 ![HMI full](https://github.com/user-attachments/assets/08033093-707e-415c-a070-41d94b5883e1)
 
 ## Solución en OpenPLC
 Para la creación de las variables en el programa OpenPLC fue necesario utilizar la [documentación](https://autonomylogic.com/docs/2-4-physical-addressing/) del programa de la dirección para los pines de entradas y salidas para un Arduino Mega.
 
-![Variables OpenPLC](https://github.com/user-attachments/assets/04d57fd8-7d57-485b-89e6-76b6dc95e5e7)
+![Variables OpenPLC si](https://github.com/user-attachments/assets/48ab51df-e69e-42d1-87a3-159e6effc711)
+
 
 Nuevamente se configuro el diagrama de Ladder para OpenPLC, con el cual se realizaría la validación con el equipo físico.
 
 ![Ladder OpenPLC](https://github.com/user-attachments/assets/92884073-89f8-438d-9a27-40551e44ede0)
 
 La evidencia del montaje en físico se presenta mediante un video. Además, en la entrega de la tarea en Teams se encuentra en la carpeta comprimida.
+
+
+![WhatsApp Image 2024-09-30 at 12 10 51 PM](https://github.com/user-attachments/assets/c6e5d631-489c-4a52-b9de-ac6530389ee0)
 
 
