@@ -29,7 +29,7 @@ Con las variables previamente creadas para el diagrama Ladder, se procedió a de
 ![HMI full](https://github.com/user-attachments/assets/08033093-707e-415c-a070-41d94b5883e1)
 
 ## Solución en OpenPLC
-Para la creación de las variables en el programa OpenPLC fue necesario utilizar la [documentación](https://autonomylogic.com/docs/2-4-physical-addressing/) del programa de la dirección para los pines de entradas y salidas para un Arduino Mega.
+Nuevamente se configuró el diagrama Ladder en OpenPLC, asegurando que la lógica de control implementada coincida exactamente con el diseño del sistema, fue necesario utilizar la [documentación](https://autonomylogic.com/docs/2-4-physical-addressing/) del programa de la dirección para los pines de entradas y salidas para un Arduino Mega. Esta etapa de configuración es crucial para garantizar un proceso de validación preciso y confiable con el equipo físico, minimizando el riesgo de errores y optimizando el tiempo de puesta en marcha.
 
 ![Variables OpenPLC si](https://github.com/user-attachments/assets/48ab51df-e69e-42d1-87a3-159e6effc711)
 
@@ -38,9 +38,10 @@ Nuevamente se configuro el diagrama de Ladder para OpenPLC, con el cual se reali
 
 ![Ladder OpenPLC](https://github.com/user-attachments/assets/92884073-89f8-438d-9a27-40551e44ede0)
 
-La evidencia del montaje en físico se presenta mediante un video. Además, en la entrega de la tarea en Teams se encuentra en la carpeta comprimida.
-
+Para la implementación física del sistema, se asignaron los pines 24, 26 y 28 del Arduino Mega a las entradas digitales, y los pines 25, 27, 29, 31 y 33 a las salidas digitales. Esta asignación de pines se realizó de acuerdo con el diagrama de conexiones y el programa en OpenPLC, garantizando una correcta comunicación entre el hardware y el software.
 
 ![WhatsApp Image 2024-09-30 at 12 10 51 PM](https://github.com/user-attachments/assets/c6e5d631-489c-4a52-b9de-ac6530389ee0)
+
+La evidencia del correcto funcionamiento del sistema se presenta a través de un video que muestra el montaje físico en operación. Este material visual permite comprobar de manera tangible la implementación de la lógica de control diseñada en OpenPLC y la correcta interacción con el hardware.
 
 
