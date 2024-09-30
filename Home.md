@@ -2,10 +2,10 @@
 Juan Manuel Parrado y Juanita Sarmiento
 
 El propósito de esta wiki es presentar un registro detallado del proceso llevado a cabo durante el taller, con el fin de automatizar de manera efectiva los niveles de los tanques que contienen líquidos químicos, siguiendo las pautas establecidas y reduciendo así el consumo de energía y el desperdicio de líquidos.
-1. [Pasos iniciales](https://github.com/juanitasarco/Workshop-3/wiki/Home/_edit#pasos-iniciales)
-2. [Diagrama Ladder](https://github.com/juanitasarco/Workshop-3/wiki/Home/_edit#diagrama-ladder)
-3. [HMI en CoDeSys](https://github.com/juanitasarco/Workshop-3/wiki/Home/_edit#hmi-en-codesys)
-4. [Solución en OpenPLC](https://github.com/juanitasarco/Workshop-3/wiki/Home/_edit#soluci%C3%B3n-en-openplc)
+1. [Pasos iniciales](https://github.com/juanitasarco/Workshop-3/wiki#pasos-iniciales)
+2. [Diagrama Ladder](https://github.com/juanitasarco/Workshop-3/wiki#diagrama-ladder)
+3. [HMI en CoDeSys](https://github.com/juanitasarco/Workshop-3/wiki#hmi-en-codesys)
+4. [Solución en OpenPLC](https://github.com/juanitasarco/Workshop-3/wiki#soluci%C3%B3n-en-openplc)
 ## Pasos iniciales
 Para dar inicio al taller, se realizó un análisis de las entradas y salidas del sistema. Se identificaron tres entradas (B1, B2 y B3), correspondientes a sensores que indican, respectivamente, tanque vacío, nivel mínimo y exceso de líquido. Asimismo, se establecieron cinco salidas (H1, H2, H3, H4 y H5) que visualizan los estados de tanque vacío, nivel bajo, nivel alto, nivel correcto y error.
 
